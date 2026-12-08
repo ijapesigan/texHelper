@@ -1,0 +1,39 @@
+# ------------------------------------------------
+# CITATION.cff file created with {cffr} R package
+# See also: https://docs.ropensci.org/cffr/
+# ------------------------------------------------
+ 
+cff-version: 1.2.0
+message: 'To cite package "texHelper" in publications use:'
+type: software
+license: MIT
+title: 'texHelper: LaTeX Table and Bibliography Helpers'
+version: 0.0.3
+abstract: 'Internal helpers for LaTeX output: formatting and rounding of numbers,
+  LaTeX array and tabular content from a matrix or data frame, biblatex preambles
+  and combined ''bib.bib'' files from a folder of ''.bib'' files, and figure helpers
+  (sizes, theme, palette, and PDF, PNG, and GIF output). The helpers are meant to
+  be copied by other projects.'
+authors:
+- family-names: Pesigan
+  given-names: Ivan Jacob Agaloos
+  email: r.jeksterslab@gmail.com
+  orcid: https://orcid.org/0000-0003-4818-8420
+preferred-citation:
+  type: manual
+  title: 'texHelper: LaTeX Table and Bibliography Helpers'
+  authors:
+  - family-names: Pesigan
+    given-names: Ivan Jacob Agaloos
+    email: r.jeksterslab@gmail.com
+    orcid: https://orcid.org/0000-0003-4818-8420
+  year: '2026'
+  notes: R package version 0.0.3
+repository-code: https://github.com/ijapesigan/texHelper
+url: https://ijapesigan.github.io/texHelper/
+contact:
+- family-names: Pesigan
+  given-names: Ivan Jacob Agaloos
+  email: r.jeksterslab@gmail.com
+  orcid: https://orcid.org/0000-0003-4818-8420
+

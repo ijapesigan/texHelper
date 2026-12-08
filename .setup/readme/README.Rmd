@@ -1,0 +1,52 @@
+---
+title: "texHelper"
+author: "Ivan Jacob Agaloos Pesigan"
+date: "`r format(Sys.time(), '%Y-%m-%d %H:%M:%S')`"
+output: rmarkdown::html_vignette
+bibliography: "vignettes.bib"
+csl: https://raw.githubusercontent.com/citation-style-language/styles/master/apa.csl
+nocite: |
+  @RCoreTeam-2026
+---
+
+<!-- README.md is generated from .setup/readme/README.Rmd. Please edit that file -->
+
+```{r}
+#| include = FALSE
+knitr::opts_chunk$set(
+  collapse = TRUE,
+  comment = "#>",
+  fig.path = "man/figures/vignettes-",
+  out.width = "100%"
+)
+```
+
+<!-- badges: start -->
+<!-- badges: end -->
+
+## Description
+
+Internal helpers for LaTeX output:
+formatting and rounding of numbers,
+LaTeX array and tabular content from a matrix or data frame,
+and biblatex preambles and combined `bib.bib` files
+from a folder of `.bib` files.
+The helpers are meant to be copied by other projects [@RCoreTeam-2026].
+
+## Installation
+
+You can install the development version of `texHelper` from
+[GitHub](https://github.com/ijapesigan/texHelper) with:
+
+```r
+if (!require("pak")) install.packages("pak")
+pak::pkg_install("ijapesigan/texHelper")
+```
+
+## More Information
+
+See
+[GitHub Pages](https://ijapesigan.github.io/texHelper)
+for package documentation.
+
+## References
