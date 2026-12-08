@@ -1,0 +1,91 @@
+---
+title: "texHelper: LaTeX Table and Bibliography Helpers"
+author: "Ivan Jacob Agaloos Pesigan"
+date: "`r format(Sys.time(), '%Y-%m-%d %H:%M:%S')`"
+output: rmarkdown::html_vignette
+bibliography: "vignettes.bib"
+csl: https://raw.githubusercontent.com/citation-style-language/styles/master/apa.csl
+nocite: |
+  @RCoreTeam-2026
+vignette: >
+  %\VignetteIndexEntry{texHelper: LaTeX Table and Bibliography Helpers}
+  %\VignetteEngine{knitr::rmarkdown}
+  %\VignetteEncoding{UTF-8}
+---
+
+```{r}
+#| include = FALSE
+knitr::opts_chunk$set(
+  collapse = TRUE,
+  comment = "#>"
+)
+```
+
+## Description
+
+Internal helpers for LaTeX output:
+formatting and rounding of numbers,
+LaTeX array and tabular content from a matrix or data frame,
+and biblatex preambles and combined `bib.bib` files
+from a folder of `.bib` files.
+The helpers are meant to be copied by other projects [@RCoreTeam-2026].
+
+## Installation
+
+You can install the development version of `texHelper` from
+[GitHub](https://github.com/ijapesigan/texHelper) with:
+
+```r
+if (!require("pak")) install.packages("pak")
+pak::pkg_install("ijapesigan/texHelper")
+```
+
+## Example
+
+The functions are internal and are reached with `:::`.
+
+```{r}
+#| eval = FALSE
+library(package = "texHelper")
+```
+
+Format and round numbers.
+
+```{r}
+texHelper:::.Round(x = 3.14159, digits = 2)
+texHelper:::.FormatNum(x = c(0.5, -0.25), digits = 2)
+```
+
+Create LaTeX array and tabular content from a matrix.
+
+```{r}
+x <- matrix(data = c(1, 2, 3, 4), nrow = 2)
+cat(texHelper:::.Array(x = x, digits = 1))
+cat(texHelper:::.Tabular(x = x, digits = 1))
+```
+
+Create a biblatex preamble from a folder of `.bib` files.
+
+```{r}
+root <- tempfile()
+dir.create(path = file.path(root, "bib"), recursive = TRUE)
+writeLines(
+  text = "@Book{a, title = {A}}",
+  con = file.path(root, "bib", "a.bib")
+)
+cat(
+  texHelper:::.PreambleCombined(
+    path = file.path(root, "bib"),
+    output_path = file.path(root, "out")
+  )
+)
+unlink(x = root, recursive = TRUE)
+```
+
+## Documentation
+
+See
+[GitHub Pages](https://ijapesigan.github.io/texHelper)
+for package documentation.
+
+## References

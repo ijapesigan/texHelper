@@ -1,0 +1,29 @@
+Package: texHelper
+Title: LaTeX Table and Bibliography Helpers
+Version: 0.0.3
+Authors@R: 
+    person(given = "Ivan Jacob Agaloos",
+           family = "Pesigan",
+           role = c("aut", "cre", "cph"),
+           email = "r.jeksterslab@gmail.com",
+           comment = c(ORCID = "0000-0003-4818-8420"))
+Description: Internal helpers for LaTeX output: formatting and rounding of
+    numbers, LaTeX array and tabular content from a matrix or data frame,
+    biblatex preambles and combined 'bib.bib' files from a folder of
+    '.bib' files, and figure helpers (sizes, theme, palette, and PDF, PNG,
+    and GIF output). The helpers are meant to be copied by other projects.
+URL: https://github.com/ijapesigan/texHelper,
+        https://ijapesigan.github.io/texHelper/
+BugReports: https://github.com/ijapesigan/texHelper/issues
+License: MIT + file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+Depends: R (>= 3.0.0)
+Suggests: ggplot2, knitr, magick, rmarkdown, testthat
+VignetteBuilder: knitr
+Config/roxygen2/version: 8.1.2.9000
+NeedsCompilation: no
+Packaged: 2026-12-08 16:02:38 UTC; root
+Author: Ivan Jacob Agaloos Pesigan [aut, cre, cph] (ORCID:
+    <https://orcid.org/0000-0003-4818-8420>)
+Maintainer: Ivan Jacob Agaloos Pesigan <r.jeksterslab@gmail.com>
