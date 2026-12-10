@@ -34,7 +34,7 @@
 `#> `\
 `#> loaded via a namespace (and not attached):`\
 `#> [1] compiler_4.6.2  cli_3.6.6.9000  tools_4.6.2     otel_0.3.0     `\
-`#> [5] rProject_0.0.95 knitr_1.52      xfun_0.63       rlang_1.3.0    `\
+`#> [5] rProject_0.0.96 knitr_1.52      xfun_0.63       rlang_1.3.0    `\
 `#> [9] evaluate_1.0.5`
 
 ## Packages
@@ -42,7 +42,7 @@
 \
 `utils``::`[`installed.packages`](https://rdrr.io/r/utils/installed.packages.html)`(``)``[``, `[`c`](https://rdrr.io/r/base/c.html)`(``"Package"``, ``"Version"``)``]`\
 `#>                   Package             Version     `\
-`#> rProject          "rProject"          "0.0.95"    `\
+`#> rProject          "rProject"          "0.0.96"    `\
 `#> texHelper         "texHelper"         "0.0.3"     `\
 `#> abind             "abind"             "1.4-8"     `\
 `#> Amelia            "Amelia"            "1.8.3"     `\
@@ -498,6 +498,6 @@
 ## Memory
 
     #>                total        used        free      shared  buff/cache   available
-    #> Mem:            44Gi       5.4Gi        33Gi        13Mi       5.7Gi        39Gi
+    #> Mem:            44Gi       7.2Gi        30Gi        14Mi       7.8Gi        37Gi
     #> Swap:           22Gi          0B        22Gi
-    #> Total:          66Gi       5.4Gi        56Gi
+    #> Total:          66Gi       7.2Gi        52Gi
