@@ -62,7 +62,7 @@ Create a biblatex preamble from a folder of `.bib` files.
 `#> \usepackage[style=apa,sortcites=true,sorting=nyt,backend=biber,labeldate=year]{biblatex}`\
 `#> \DeclareLanguageMapping{american}{american-apa}`\
 `#> `\
-`#> \addbibresource{/tmp/RtmpRWv8HL/fileca97e4e99f2/out/bib.bib}`\
+`#> \addbibresource{/tmp/RtmpLmjvsq/fileca9a6c3c99/out/bib.bib}`\
 `#> `\
 `#> \DeclareSourcemap{`\
 `#> \maps[datatype = bibtex]{`\
